@@ -4,17 +4,15 @@ publication:
       - Vikas Reddy
       - Giovanni Luca Ciampaglia
     # venue_short: "ICWSM 2025"
-    venue_long: "In preparation for submission to AAAI ICWSM"
+    # venue_long: "In preparation for submission to AAAI ICWSM 2026"
     arxiv: "https://arxiv.org/abs/2501.10557"
     website: "https://csdl.umd.edu/murkysky/"
     api: "https://rapidapi.com/csdl-umd-csdl-umd-default/api/murkysky-api"
-    
   - title: "Exploring the Impact of Tone and Style of Speech of AI Responses on Human Decision-Making"
     authors: 
       - Vikas Reddy
       - Allen Shen
       - Francis Durso 
-    # venue_short: "ICWSM 2025"
-    venue_long: "Advanced HCI: Research Methods Class Final Project"
+    venue_short: "Advanced HCI"
+    venue_long: "Research Methods Class Final Project"
     arxiv: "https://drive.google.com/file/d/1vWDle6Vi-QSyqNfUDAAhJ-hd2CorLMcM/view?usp=sharing"
-    

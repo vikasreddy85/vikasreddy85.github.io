@@ -1,6 +1,11 @@
 list:
-  - title: "Started my Master's in Computer Science at Johns Hopkins University"
-    date: "Jan 2025"
-  - title: "Completed my summer internship as an NLP Intern at VoicePing"
+  - title: "Introspecter accepted as a poster at ICML FAGEN 2026"
+    date: "May 2026"
+    description: "Introspecter, a framework for diagnosing failure modes in multi-agent LLM debate systems, was accepted for poster presentation at the ICML 2026 Workshop on Failure Modes in Agentic AI: Reproducible Triggers, Trace Diagnostics, and Verified Fixes (FAGEN)."
+  - title: "MurkySky accepted as a lightning talk at ATScience 2026"
+    date: "March 2026"
+    description: "MurkySky, a tool for analyzing news reliability on Bluesky, was accepted as a lightning talk at ATScience 2026. Although I was unable to present in person due to a Canadian visa denial, the work was selected through the workshop's review process."
+
+  - title: "Completed NLP internship at VoicePing"
     date: "Aug 2023"
-    description: "I fine-tuned OpenAI Whisper to improve speech-to-text transcription accuracy for Japanese (6.97% word error rate) and Vietnamese (7.33% word error rate). I also developed a prototype web app using FastAPI, Next.js, and Firebase to enhance performance."
+    description: "Developed multilingual speech recognition systems by fine-tuning OpenAI Whisper, achieving 6.97% word error rate for Japanese and 7.33% for Vietnamese. Built a prototype web application using FastAPI, Next.js, and Firebase to support model evaluation and deployment."

@@ -1,18 +1,19 @@
 publication:
+  - title: "Introspecter: Diagnosing Multi-Agent LLM Debate Failures"
+    authors: 
+      - Vikas Reddy
+      - Harsh Satija
+      - Gillian K. Hadfield
+    venue_short: "ICML FAGEN 2026"
+    venue_long: "Failure Modes in Agentic AI: Reproducible Triggers, Trace Diagnostics, and Verified Fixes"
+    arxiv: "https://openreview.net/forum?id=PMd8wkf8sr&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FWorkshop%2FFAGEN%2FAuthors%23your-submissions)"
+    website: "https://icml.cc/virtual/2026/workshop/54094"
+
   - title: "MurkySky: Analyzing News Reliability on Bluesky"
     authors: 
       - Vikas Reddy
       - Giovanni Luca Ciampaglia
-    # venue_short: "ICWSM 2025"
-    # venue_long: "In preparation for submission to AAAI ICWSM 2026"
+    venue_short: "ATScience 2026"
+    venue_long: "ATProto for Science (side event of ATmosphereConf 2026)"
     arxiv: "https://arxiv.org/abs/2501.10557"
     website: "https://csdl.umd.edu/murkysky/"
-    api: "https://rapidapi.com/csdl-umd-csdl-umd-default/api/murkysky-api"
-  - title: "Exploring the Impact of Tone and Style of Speech of AI Responses on Human Decision-Making"
-    authors: 
-      - Vikas Reddy
-      - Allen Shen
-      - Francis Durso 
-    venue_short: "Advanced HCI"
-    venue_long: "Research Methods Class Final Project"
-    arxiv: "https://drive.google.com/file/d/1vWDle6Vi-QSyqNfUDAAhJ-hd2CorLMcM/view?usp=sharing"

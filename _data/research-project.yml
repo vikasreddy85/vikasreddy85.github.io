@@ -1,18 +1,36 @@
 project:
+  - title: "Introspecter: Diagnosing Multi-Agent LLM Debate Failures"
+    image: "icml.jpg"
+    description: "An LLM evaluation platform for multi-agent AI debates, automating benchmarking, scoring, and experiment tracking across OpenRouter-hosted models. Analysis of 100K+ agent responses across 800+ conversations revealed a 2.06x loss-to-recovery ratio, showing models discard correct answers over twice as often as they correct errors under peer disagreement."
+    link: "https://github.com/TheNormativityLab/introspecter"
+    date: "2025 - Present"
+
   - title: "MurkySky: Analyzing News Reliability on Bluesky"
     image: "bsky.jpg"
-    description: "Explore how MurkySky tracks news reliability on Bluesky, focusing on reliable content and partisan-driven unreliable news."
-    link: https://csdl.umd.edu/murkysky/
-    date: "Aug 2023 - Jan 2025"
+    description: "A real-time ingestion pipeline processing 1M+ posts/day from the Bluesky firehose, paired with an NLP clustering pipeline over 20M+ news links using embedding-based retrieval and BART summarization to surface emerging narratives. Includes a public REST API used by 15+ external researchers and a live analytics dashboard tracking reliability and engagement trends."
+    link: "https://github.com/CSDL-UMD/bluesky-project"
+    date: "Aug 2023 - May 2026"
 
-  - title: "Financial Chatbot"
-    image: "chat.svg"
-    description: "This chatbot uses GPT-4o mini and Gemini API to provide personalized financial advice on budgeting, investments, and financial planning. Built with Next.js and Tailwind CSS, it stores conversation data in Supabase for easy access and sharing with other users."
-    link: https://finance-chatbot.vercel.app/
-    date: "May 2024 - Aug 2024"
+  - title: "J-League Soccer Match Outcome Predictor"
+    image: "soccer.jpg"
+    description: "A time-series ML pipeline predicting J-League match outcomes from 6,000+ historical matches across 19 seasons. Engineered 35+ predictive features and trained a time-series cross-validated XGBoost classifier, achieving an 8.7% improvement over baseline, with predictions served through a live Streamlit dashboard."
+    link: "https://github.com/vikasreddy85/j1-soccer-league-dashboard"
+    date: "July 2026"
 
-  - title: "My-Fitterp-Pal"
-    image: "hack.jpg"
-    description: "This web app calculates daily calorie intake and suggests meal options from the University of Maryland dining halls. Created for Bitcamp Hackathon."
-    link: https://cmsc335-final-project-121k.onrender.com/
-    date: "April 2023"
+  - title: "LLM Emotion Mapping"
+    image: "wildchat.png"
+    description: "A large-scale analysis of 148K ChatGPT conversations, using BERTopic to cluster them into 79 semantic topics and a RoBERTa GoEmotions classifier to quantify user affect, uncovering statistically distinct emotional signatures across 37 domain categories."
+    link: "https://github.com/vikasreddy85/wildchat-topic-affect-modeling"
+    date: "April 2026"
+
+  - title: "JHU Cloud Computing Project"
+    image: "topology.jpg"
+    description: "A cloud-native distributed application built for a JHU systems course, covering scalable service design, deployment, and infrastructure management on modern cloud platforms."
+    link: "https://github.com/vikasreddy85/jhu-cloud-computing-project"
+    date: "Dec 2025"
+
+  - title: "Face Recognition Model"
+    image: "face.png"
+    description: "A computer vision pipeline for facial detection and identity classification, built to explore feature extraction and classification techniques for face recognition tasks."
+    link: "https://github.com/vikasreddy85/Face-Recognition-Model"
+    date: "Aug 2022"

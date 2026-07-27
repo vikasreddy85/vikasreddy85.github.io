@@ -5,7 +5,7 @@ publication:
       - Harsh Satija
       - Gillian K. Hadfield
     venue_short: "ICML FAGEN 2026"
-    venue_long: "Failure Modes in Agentic AI: Reproducible Triggers, Trace Diagnostics, and Verified Fixes"
+    venue_long: "Failure Modes in Agentic AI"
     arxiv: "https://openreview.net/forum?id=PMd8wkf8sr&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FWorkshop%2FFAGEN%2FAuthors%23your-submissions)"
     website: "https://icml.cc/virtual/2026/workshop/54094"
 

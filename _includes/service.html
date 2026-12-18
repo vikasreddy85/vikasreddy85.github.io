@@ -1,0 +1,14 @@
+<section id="service" class="block" data-title="Service" aria-labelledby="h-service">
+  <h2 class="section-title" id="h-service">Service</h2>
+  <p class="service-note">Reviewer for the following workshops.</p>
+  <div class="service">
+    {% for s in site.data.service %}
+    <div class="service-row">
+      <h3>{{ s.venue | escape }}</h3>
+      <ul>
+        {% for w in s.workshops %}<li>{{ w.name | escape }} <span class="short">({{ w.short | escape }})</span></li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>

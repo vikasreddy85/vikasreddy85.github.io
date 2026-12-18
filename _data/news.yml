@@ -1,11 +1,15 @@
-list:
-  - title: "Introspecter accepted as a poster at ICML FAGEN 2026"
-    date: "May 2026"
-    description: "Introspecter, a framework for diagnosing failure modes in multi-agent LLM debate systems, was accepted for poster presentation at the ICML 2026 Workshop on Failure Modes in Agentic AI: Reproducible Triggers, Trace Diagnostics, and Verified Fixes (FAGEN)."
-  - title: "MurkySky accepted as a lightning talk at ATScience 2026"
-    date: "March 2026"
-    description: "MurkySky, a tool for analyzing news reliability on Bluesky, was accepted as a lightning talk at ATScience 2026. Although I was unable to present in person due to a Canadian visa denial, the work was selected through the workshop's review process."
-
-  - title: "Completed NLP internship at VoicePing"
-    date: "Aug 2023"
-    description: "Developed multilingual speech recognition systems by fine-tuning OpenAI Whisper, achieving 6.97% word error rate for Japanese and 7.33% for Vietnamese. Built a prototype web application using FastAPI, Next.js, and Firebase to support model evaluation and deployment."
+# Newest first. type: grad | paper | talk | work | program.  Items support Markdown (links, **bold**).
+- year: 2026
+  events:
+    - { month: December, type: program, text: "**Accepted to AI Safety Camp.** I'll be working on Agent Forensics: Attributing Failures in Multi-Agent AI Systems, an open-source tool that reconstructs fragmented logs, explains failures, and traces each one back to the agent where it started. The project is led by Dr. Mathieu Duteil." }
+    - { month: December, type: program, text: "**Accepted to AI Safety for Builders.** I'll be extending EuroSafeGuard into a strong baseline and environment for prompt injection blue-teaming research." }
+    - { month: September, type: paper, text: "**Reasons or Rhetoric? accepted at two NeurIPS 2026 workshops.** A counterfactual audit of LLM judges in pairwise debate-style evaluation, accepted (non-archival) at Can We Trust the Judge? and Who Verifies the Agents?" }
+    - { month: May, type: grad, text: "**Graduated from Johns Hopkins University** with an M.S.E. in Computer Science." }
+    - { month: May, type: paper, text: "**Introspecter accepted as a poster at ICML FAGEN 2026.** A framework for diagnosing failure modes in multi-agent LLM debate systems, accepted at the ICML 2026 Workshop on Failure Modes in Agentic AI." }
+    - { month: March, type: talk, text: "**MurkySky accepted as a lightning talk at ATScience 2026.** A tool for analyzing news reliability on Bluesky. I couldn't present in person because of a Canadian visa denial, but the work was selected through the workshop's review process." }
+- year: 2024
+  events:
+    - { month: August, type: grad, text: "**Graduated from the University of Maryland, College Park** with a B.S. in Computer Science." }
+- year: 2023
+  events:
+    - { month: August, type: work, text: "**Completed NLP internship at VoicePing.** Fine-tuned OpenAI Whisper for multilingual speech recognition, reaching 6.97% word error rate for Japanese and 7.33% for Vietnamese, and built a prototype evaluation and deployment web app with FastAPI, Next.js, and Firebase." }

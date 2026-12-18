@@ -1,0 +1,48 @@
+<script>
+(function () {
+  var site = {{ site.title | jsonify }};
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[data-title], #news'));
+  sections.forEach(function (s) { if (!s.dataset.title) s.dataset.title = 'News'; });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.navbar-list a[href^="#"]'));
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Tab title follows the section you are reading: "Papers | Vikas Reddy"
+  function update() {
+    var cur = sections[0];
+    sections.forEach(function (s) { if (s.getBoundingClientRect().top <= 140) cur = s; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = sections[sections.length - 1];
+    document.title = cur.dataset.title + ' | ' + site;
+    navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + cur.id); });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(function () { update(); ticking = false; }); }
+  }, { passive: true });
+  update();
+
+  // In-page links scroll directly, so they also work inside embedded previews
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var target = id ? document.getElementById(id) : document.body;
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    try { history.replaceState(null, '', id && id !== 'top' ? '#' + id : location.pathname); } catch (err) {}
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[target="_blank"]');
+    if (!a) return;
+    var href = a.href;
+    if (!/^https?:/i.test(href)) return;
+    var w = null;
+    try { w = window.open(href, '_blank'); } catch (err) {}
+    e.preventDefault();
+    if (w) { try { w.opener = null; } catch (err) {} return; }
+    window.location.assign(href);
+  });
+})();
+</script>

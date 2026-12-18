@@ -1,17 +1,24 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: "en" }}">
-
-  {%- include head.html -%}
-
-  <body>
-
-    {%- include header.html -%}
-
-    <main class="page-content" aria-label="Content">
-      <div class="wrapper">
-        {{ content }}
-      </div>
+<html lang="{{ site.lang }}">
+<head>
+  {% include head.html %}
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  {% include header.html %}
+  <div class="content">
+    {% include sidebar.html %}
+    <main id="main" class="column text-column" tabindex="-1">
+      <section id="about" class="block" data-title="About" aria-labelledby="h-about">
+        <h2 class="section-title" id="h-about">About</h2>
+        {{ content | replace: '<a href="http', '<a target="_blank" rel="noopener noreferrer" href="http' }}
+      </section>
+      {% include publications.html %}
+      {% include service.html %}
+      {% include news.html %}
     </main>
-  </body>
-
+  </div>
+  {% include footer.html %}
+  {% include scripts.html %}
+</body>
 </html>

@@ -1,30 +1,22 @@
-# Site settings
 title: Vikas Reddy
+description: >-
+  Vikas Reddy is a computer scientist working on multi-agent LLM systems,
+  evaluation, and computational social science. M.S.E. in Computer Science,
+  Johns Hopkins University.
+url: https://vikasreddy85.github.io
+baseurl: ""
+lang: en-US
 author:
   name: Vikas Reddy
-  email: vkasire2@jhu.edu
-description: > # this means to ignore newlines until "show_excerpts:"
-  Vikas Reddy's personal website
+  email: vikas85@umd.edu
+  github: https://github.com/vikasreddy85
+  linkedin: https://www.linkedin.com/in/vikasreddy85/
+  scholar: https://scholar.google.com/citations?user=w49k3AgAAAAJ&hl=en
+resume: assets/pdf/Vikas_Reddy_Resume.pdf
+image: /assets/img/profile.jpg
 
-show_excerpts: false # set to true to show excerpts on the homepage
-
-# Minima date format
-# refer to https://shopify.github.io/liquid/filters/date/ if you want to customize this
-plugins:
- - jekyll-feed
- - jekyll-seo-tag
-
-theme: minima
-
-# Collections
-collections:
-  projects:
-    output: true
-    permalink: /projects/:slug
-
-defaults:
-  - scope:
-      path: ""
-      type: "projects"
-    values:
-      layout: "project-detail"
+exclude:
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - README.md

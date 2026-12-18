@@ -1,0 +1,22 @@
+<section id="news" class="block" data-title="News" aria-labelledby="h-news">
+  <h2 class="section-title" id="h-news">News</h2>
+  <div class="news">
+    {% for year in site.data.news %}
+    <div class="year">
+      <h3 class="year-badge" id="news-{{ year.year }}">{{ year.year }}</h3>
+      <ol class="events" aria-labelledby="news-{{ year.year }}">
+        {% for ev in year.events %}
+        {% case ev.type %}{% when 'grad' %}{% assign icon = 'graduation-cap' %}{% when 'paper' %}{% assign icon = 'file-text-o' %}{% when 'talk' %}{% assign icon = 'microphone' %}{% when 'program' %}{% assign icon = 'users' %}{% else %}{% assign icon = 'briefcase' %}{% endcase %}
+        <li class="event {{ ev.type }}">
+          <span class="node" aria-hidden="true"><i class="fa fa-{{ icon }}"></i></span>
+          <div class="event-body">
+            <p class="event-date">{% if ev.month %}{{ ev.month | escape }} {% endif %}{{ year.year }}</p>
+            <p class="event-text">{{ ev.text | markdownify | remove: '<p>' | remove: '</p>' | strip | replace: '<a href="http', '<a target="_blank" rel="noopener noreferrer" href="http' }}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+    {% endfor %}
+  </div>
+</section>

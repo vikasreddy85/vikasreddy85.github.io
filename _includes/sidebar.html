@@ -1,0 +1,11 @@
+<aside class="column picture-column" aria-label="Profile and contact links">
+  <img class="profile-picture" src="assets/img/profile.jpg" width="640" height="640"
+       alt="Portrait of {{ site.author.name }}" fetchpriority="high" decoding="async">
+  <ul class="links">
+    <li><a href="{{ site.author.scholar }}" target="_blank" rel="me noopener noreferrer"><img class="scholar-icon" src="assets/img/google-scholar.svg" width="22" height="22" alt=""><span>Google Scholar</span></a></li>
+    <li><a href="{{ site.author.github }}" target="_blank" rel="me noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i><span>GitHub</span></a></li>
+    <li><a href="{{ site.author.linkedin }}" target="_blank" rel="me noopener noreferrer"><i class="fa fa-linkedin-square" aria-hidden="true"></i><span>LinkedIn</span></a></li>
+    <li><a href="mailto:{{ site.author.email }}"><i class="fa fa-envelope-o" aria-hidden="true"></i><span>Email</span></a></li>
+  </ul>
+  <p class="email-text">{{ site.author.email }}</p>
+</aside>

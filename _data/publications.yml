@@ -1,0 +1,26 @@
+- title: "Introspecter: Diagnosing Multi-Agent LLM Debate Failures"
+  authors: [Vikas Reddy, Harsh Satija, Gillian Hadfield]
+  venue: "ICML 2026 Workshop on Failure Modes in Agentic AI (FAGEN)"
+  status: Accepted
+  tags: [safety, multi-agent]
+  links:
+    - { label: paper, url: "https://openreview.net/forum?id=PMd8wkf8sr", icon: file-pdf-o }
+    - { label: workshop, url: "https://icml.cc/virtual/2026/workshop/54094", icon: globe }
+    - { label: code, url: "https://github.com/TheNormativityLab/introspecter", icon: github }
+
+- title: "Reasons or Rhetoric? A Counterfactual Audit of LLM Judges in Pairwise Debate-Style Evaluation"
+  authors: [Vikas Reddy]
+  venue: "NeurIPS 2026 Workshops: Can We Trust the Judge? and Who Verifies the Agents?"
+  status: Accepted
+  tags: [evaluation]
+  links:
+    - { label: paper, url: "https://openreview.net/forum?id=HsWjnYT9hz", icon: file-pdf-o }
+
+- title: "MurkySky: Analyzing News Reliability on Bluesky"
+  authors: [Vikas Reddy, Giovanni Luca Ciampaglia]
+  venue: "ICWSM 2027 (manuscript in preparation); lightning talk at ATScience 2026"
+  status: "In preparation"
+  tags: [social]
+  links:
+    - { label: paper, url: "https://arxiv.org/abs/2501.10557", icon: file-pdf-o }
+    - { label: code, url: "https://github.com/CSDL-UMD/bluesky-project", icon: github }

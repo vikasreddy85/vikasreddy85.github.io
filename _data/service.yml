@@ -1,0 +1,14 @@
+- venue: "ICML 2026"
+  workshops:
+    - { name: "Failure Modes in Agentic AI", short: FAGEN }
+- venue: "EMNLP 2026"
+  workshops:
+    - { name: "Research on Agent Language Models", short: REALM }
+- venue: "NeurIPS 2026"
+  workshops:
+    - { name: "Trustworthy AI for Good", short: AI4GOOD }
+    - { name: "Interpreting Agent Behavior", short: IAB }
+    - { name: "Can We Trust the Judge?", short: JUDGe }
+    - { name: "Mathematical Reasoning and AI", short: MATH-AI }
+    - { name: "LLMs for Social Reasoning and Simulation", short: SocialAgent }
+    - { name: "Who Verifies the Agents?", short: Verify-Agents }

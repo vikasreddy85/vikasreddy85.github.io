@@ -1,0 +1,15 @@
+<section id="publications" class="block" data-title="Papers" aria-labelledby="h-publications">
+  <h2 class="section-title" id="h-publications">Selected Papers</h2>
+  {% for p in site.data.publications %}
+  <article class="research-box">
+    <h3 class="research-title">{{ p.title | escape }}</h3>
+    {% if p.tags %}<div class="research-tags">{% for tag in p.tags %}<span class="tag {{ tag }}">{{ site.data.research_tags[tag] | escape }}</span>{% endfor %}</div>{% endif %}
+    <p class="research-authors">{% for a in p.authors %}{% if a == site.author.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+    <div class="research-details">
+      <span class="research-venue">{{ p.venue | escape }}</span>
+      <span class="status {{ p.status | slugify }}">{{ p.status | escape }}</span>
+    </div>
+    {% if p.links %}<div class="research-links">{% for l in p.links %}<a href="{{ l.url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ l.label | capitalize }} for {{ p.title | escape }}"><i class="fa fa-{{ l.icon }}" aria-hidden="true"></i>{{ l.label | escape }}</a>{% endfor %}</div>{% endif %}
+  </article>
+  {% endfor %}
+</section>

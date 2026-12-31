@@ -1,5 +1,30 @@
 <script>
 (function () {
+  var button = document.querySelector('.theme-toggle');
+  if (!button) return;
+  var root = document.documentElement;
+  function show(theme) {
+    root.setAttribute('data-theme', theme);
+    button.setAttribute('aria-pressed', theme === 'dark');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = theme === 'dark' ? '#1d1e22' : '#ffffff';
+  }
+  show(root.getAttribute('data-theme'));
+  button.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    show(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+  var system = window.matchMedia('(prefers-color-scheme: dark)');
+  if (system.addEventListener) system.addEventListener('change', function (e) {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (err) {}
+    if (!saved) show(e.matches ? 'dark' : 'light');
+  });
+})();
+</script>
+<script>
+(function () {
   var site = {{ site.title | jsonify }};
   var sections = Array.prototype.slice.call(document.querySelectorAll('main section[data-title], #news'));
   sections.forEach(function (s) { if (!s.dataset.title) s.dataset.title = 'News'; });
@@ -8,9 +33,11 @@
 
   // Tab title follows the section you are reading: "Papers | Vikas Reddy"
   function update() {
+    if (!sections.length) return;
     var cur = sections[0];
     sections.forEach(function (s) { if (s.getBoundingClientRect().top <= 140) cur = s; });
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = sections[sections.length - 1];
+    if (!cur) return; // project pages have no homepage sections
     document.title = cur.dataset.title + ' | ' + site;
     navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + cur.id); });
   }

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+<script>
+  // Set the theme before the page paints, to avoid a white flash
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Projects | Vikas Reddy</title>
+<meta name="description" content="Vikas Reddy is a computer scientist working on multi-agent LLM systems, evaluation, and computational social science. M.S.E. in Computer Science, Johns Hopkins University.">
+<link rel="canonical" href="http://localhost:4000/projects/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vikas Reddy">
+<meta property="og:description" content="Vikas Reddy is a computer scientist working on multi-agent LLM systems, evaluation, and computational social science. M.S.E. in Computer Science, Johns Hopkins University.">
+<meta property="og:url" content="http://localhost:4000/projects/">
+<meta property="og:image" content="http://localhost:4000/assets/img/profile.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/vendor/font-awesome/css/font-awesome.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  
+<header class="navbar">
+  <div class="container">
+    <a class="navbar-title" href="/#top">Vikas Reddy</a>
+    <nav aria-label="Primary">
+      <ul class="navbar-list">
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#publications">Papers</a></li>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/#service">Service</a></li>
+        <li><a href="/#news">News</a></li>
+        <li><a class="resume-link" href="/assets/pdf/Vikas_Reddy_Resume.pdf" type="application/pdf" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>Resume</a></li>
+        <li><button type="button" class="theme-toggle" aria-label="Toggle dark mode"><i class="fa fa-adjust" aria-hidden="true"></i></button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <div class="content">
+    <main id="main" class="column text-column project" tabindex="-1">
+      <h1>Projects</h1>
+      
+<h2 id="murkysky"><a href="/projects/murkysky/">MurkySky</a></h2>
+
+<p>Analyzing News Reliability on Bluesky</p>
+
+
+    </main>
+  </div>
+  <footer class="site-footer">
+  <p></p>
+  <p><a href="#top">Back to top</a></p>
+</footer>
+
+  <script>
+(function () {
+  var button = document.querySelector('.theme-toggle');
+  if (!button) return;
+  var root = document.documentElement;
+  function show(theme) {
+    root.setAttribute('data-theme', theme);
+    button.setAttribute('aria-pressed', theme === 'dark');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = theme === 'dark' ? '#1d1e22' : '#ffffff';
+  }
+  show(root.getAttribute('data-theme'));
+  button.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    show(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+  var system = window.matchMedia('(prefers-color-scheme: dark)');
+  if (system.addEventListener) system.addEventListener('change', function (e) {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (err) {}
+    if (!saved) show(e.matches ? 'dark' : 'light');
+  });
+})();
+</script>
+<script>
+(function () {
+  var site = "Vikas Reddy";
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[data-title], #news'));
+  sections.forEach(function (s) { if (!s.dataset.title) s.dataset.title = 'News'; });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.navbar-list a[href^="#"]'));
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Tab title follows the section you are reading: "Papers | Vikas Reddy"
+  function update() {
+    if (!sections.length) return;
+    var cur = sections[0];
+    sections.forEach(function (s) { if (s.getBoundingClientRect().top <= 140) cur = s; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = sections[sections.length - 1];
+    if (!cur) return; // project pages have no homepage sections
+    document.title = cur.dataset.title + ' | ' + site;
+    navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + cur.id); });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(function () { update(); ticking = false; }); }
+  }, { passive: true });
+  update();
+
+  // In-page links scroll directly, so they also work inside embedded previews
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var target = id ? document.getElementById(id) : document.body;
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    try { history.replaceState(null, '', id && id !== 'top' ? '#' + id : location.pathname); } catch (err) {}
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[target="_blank"]');
+    if (!a) return;
+    var href = a.href;
+    if (!/^https?:/i.test(href)) return;
+    var w = null;
+    try { w = window.open(href, '_blank'); } catch (err) {}
+    e.preventDefault();
+    if (w) { try { w.opener = null; } catch (err) {} return; }
+    window.location.assign(href);
+  });
+})();
+</script>
+
+</body>
+</html>

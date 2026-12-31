@@ -222,3 +222,45 @@ a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
   .navbar, .skip-link { position: static; }
   .site-footer p:last-child { display: none; }
 }
+
+/* ---------- Project pages ---------- */
+.project { max-width: 42rem; margin: 0 auto; }
+.project h1 { font-size: 1.9rem; margin-bottom: 1rem; }
+.project h2 { font-size: 1.3rem; margin: 1.8rem 0 0.6rem; }
+.project ul, .project ol { padding-left: 1.2rem; margin-bottom: 1em; }
+.project img { max-width: 100%; height: auto; }
+.project pre { overflow-x: auto; }
+
+/* ---------- Dark mode ---------- */
+.theme-toggle { background: none; border: 0; padding: 0.2rem; color: var(--text); font-size: 1.1rem; cursor: pointer; }
+.theme-toggle:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --text: #c4c5c9;
+  --muted: #989aa1;
+  --rule: #34363c;
+  --accent: #d9928b;
+  --link: #92b3d6;
+}
+[data-theme="dark"] body { background: #1d1e22; }
+[data-theme="dark"] .navbar { background: rgba(29, 30, 34, 0.96); }
+[data-theme="dark"] .skip-link,
+[data-theme="dark"] .year-badge,
+[data-theme="dark"] .navbar-list .resume-link:hover { color: #1d1e22; }
+[data-theme="dark"] .node { box-shadow: 0 0 0 4px #1d1e22; }
+[data-theme="dark"] .event-date { color: color-mix(in srgb, var(--c) 45%, white); }
+[data-theme="dark"] .org.jhu { color: #8fb0d4; }
+[data-theme="dark"] .org.normativity { color: #b7a0d0; }
+[data-theme="dark"] .org.umd { color: #d9939b; }
+[data-theme="dark"] .links .fa-github { color: var(--text); }
+[data-theme="dark"] .links .fa-linkedin-square { color: #7ea9c6; }
+[data-theme="dark"] .status.accepted,
+[data-theme="dark"] .status.accepted-non-archival { color: #86bd9c; }
+[data-theme="dark"] .status.in-preparation { color: #cfa56f; }
+[data-theme="dark"] .tag,
+[data-theme="dark"] .node,
+[data-theme="dark"] .year-badge { filter: saturate(0.6) brightness(0.9); }
+[data-theme="dark"] .year-badge { filter: none; }
+[data-theme="dark"] .profile-picture,
+[data-theme="dark"] .project img { filter: brightness(0.82); }

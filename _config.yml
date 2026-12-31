@@ -15,6 +15,15 @@ author:
 resume: assets/pdf/Vikas_Reddy_Resume.pdf
 image: /assets/img/profile.jpg
 
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+
 exclude:
   - vendor
   - Gemfile

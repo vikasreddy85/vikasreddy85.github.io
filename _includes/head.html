@@ -1,18 +1,27 @@
 <meta charset="UTF-8">
+<script>
+  // Set the theme before the page paints, to avoid a white flash
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  })();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>About | {{ site.title }}</title>
+<title>{% if page.url == "/" %}About{% else %}{{ page.title | escape }}{% endif %} | {{ site.title }}</title>
 <meta name="description" content="{{ site.description | strip_newlines | strip | escape }}">
-<link rel="canonical" href="{{ site.url }}/">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{ site.title }}">
 <meta property="og:description" content="{{ site.description | strip_newlines | strip | escape }}">
-<meta property="og:url" content="{{ site.url }}/">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:image" content="{{ site.url }}{{ site.image }}">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/vendor/font-awesome/css/font-awesome.min.css">
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="{{ '/assets/vendor/font-awesome/css/font-awesome.min.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">

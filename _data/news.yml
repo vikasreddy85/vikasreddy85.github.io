@@ -1,7 +1,6 @@
 # Newest first. type: grad | paper | talk | work | program.  Items support Markdown (links, **bold**).
 - year: 2026
   events:
-    - { month: December, type: program, text: "**Accepted to AI Safety Camp.** I'll be working on Agent Forensics: Attributing Failures in Multi-Agent AI Systems, an open-source tool that reconstructs fragmented logs, explains failures, and traces each one back to the agent where it started. The project is led by Dr. Mathieu Duteil." }
     - { month: December, type: program, text: "**Accepted to AI Safety for Builders.** I'll be extending EuroSafeGuard into a strong baseline and environment for prompt injection blue-teaming research." }
     - { month: September, type: paper, text: "**Reasons or Rhetoric? accepted at two NeurIPS 2026 workshops.** A counterfactual audit of LLM judges in pairwise debate-style evaluation, accepted (non-archival) at Can We Trust the Judge? and Who Verifies the Agents?" }
     - { month: May, type: grad, text: "**Graduated from Johns Hopkins University** with an M.S.E. in Computer Science." }

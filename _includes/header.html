@@ -1,13 +1,16 @@
+{% if page.url != "/" %}{% assign home = "/" | relative_url %}{% endif %}
 <header class="navbar">
   <div class="container">
-    <a class="navbar-title" href="#top">{{ site.title }}</a>
+    <a class="navbar-title" href="{{ home }}#top">{{ site.title }}</a>
     <nav aria-label="Primary">
       <ul class="navbar-list">
-        <li><a href="#about">About</a></li>
-        <li><a href="#publications">Papers</a></li>
-        <li><a href="#service">Service</a></li>
-        <li><a href="#news">News</a></li>
+        <li><a href="{{ home }}#about">About</a></li>
+        <li><a href="{{ home }}#publications">Papers</a></li>
+        <li><a href="{{ '/projects/' | relative_url }}">Projects</a></li>
+        <li><a href="{{ home }}#service">Service</a></li>
+        <li><a href="{{ home }}#news">News</a></li>
         <li><a class="resume-link" href="{{ site.resume | relative_url }}" type="application/pdf" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>Resume</a></li>
+        <li><button type="button" class="theme-toggle" aria-label="Toggle dark mode"><i class="fa fa-adjust" aria-hidden="true"></i></button></li>
       </ul>
     </nav>
   </div>
